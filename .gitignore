@@ -1,0 +1,14 @@
+# Dépendances
+/vendor/
+/node_modules/
+
+# Environnement
+.env
+.env.local
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
